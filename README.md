@@ -1,4 +1,4 @@
-# Marketing Attribution and Incrementality
+# Marketing Attribution and Incrementality Analysis
 This project checks the effectiveness of digital marketing campaigns using multi-touch attribution and incrementality measurement.
 
 # Objectives
@@ -11,4 +11,4 @@ This project checks the effectiveness of digital marketing campaigns using multi
 Python, Pandas, NumPy, SciPy, Plotly, Matplotlib, and Google Colab.
 
 # Project status
-in dev..
+in dev.
