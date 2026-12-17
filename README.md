@@ -3,7 +3,7 @@
 
 # Overview
 Does the revenue credited to a marketing campaign reflect the additional revenue it actually generates?
-This project compares 3 attribution models with a randomized holdout experiment to evaluate Paid Social campaign effectiveness for a fictional e-commerce company.
+This project compares three attribution models with a randomized holdout experiment to evaluate Paid Social campaign effectiveness for a fictional e-commerce company.
 
 # Dataset
 - 6 marketing channels
